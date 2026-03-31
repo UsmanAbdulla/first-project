@@ -1,0 +1,38 @@
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+char op;
+double num1, num2;
+// Prompt user to enter operator and numbers
+cout &lt;&lt; &quot;Enter operator: +, -, *, /: &quot;;
+cin &gt;&gt; op;
+cout &lt;&lt; &quot;Enter two operands: &quot;;
+cin &gt;&gt; num1 &gt;&gt; num2;
+// Perform calculation based on the operator
+switch(op) {
+case &#39;+&#39;:
+cout &lt;&lt; num1 &lt;&lt; &quot; + &quot; &lt;&lt; num2 &lt;&lt; &quot; = &quot; &lt;&lt; num1 + num2;
+break;
+case &#39;-&#39;:
+cout &lt;&lt; num1 &lt;&lt; &quot; - &quot; &lt;&lt; num2 &lt;&lt; &quot; = &quot; &lt;&lt; num1 - num2;
+break;
+case &#39;*&#39;:
+cout &lt;&lt; num1 &lt;&lt; &quot; * &quot; &lt;&lt; num2 &lt;&lt; &quot; = &quot; &lt;&lt; num1 * num2;
+break;
+case &#39;/&#39;:
+// Handle division by zero
+if (num2 == 0) {
+cout &lt;&lt; &quot;Error! Division by zero is not allowed.&quot;;
+} else {
+cout &lt;&lt; num1 &lt;&lt; &quot; / &quot; &lt;&lt; num2 &lt;&lt; &quot; = &quot; &lt;&lt; num1 / num2;
+}
+break;
+default:
+// Error message for invalid operator
+cout &lt;&lt; &quot;Error! operator is not correct&quot;;
+break;
+
+}
+cout &lt;&lt; endl; // Add a newline at the end
+return 0;
+}
